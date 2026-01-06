@@ -1,16 +1,31 @@
-# React + Vite
+# Assignment 6 – Post Dashboard (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
+This project is a simple **Post Dashboard** built with **React + Vite**.  
+It demonstrates real-world React behavior with:
 
-Currently, two official plugins are available:
+- Side effects using `useEffect`
+- Safe async fetching with `fetch`
+- Handling **loading**, **error**, and **empty** states
+- Managing async state transitions using **`useReducer`**
+- Controlled form input for filtering (derived state)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+> UI is intentionally minimal. The focus is correctness and reasoning.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack / Rules Followed
+- React (Functional Components)
+- `useState`, `useEffect`, `useReducer`
+- Fetch API (no Axios)
+- Controlled inputs
+- Immutable state updates
+- Conditional rendering
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Not Used (per restrictions)
+- No Context API
+- No Redux / Zustand
+- No custom hooks
+- No React Query / Axios
+- No Suspense
+- No UI libraries
